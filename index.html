@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f8faf9;
+            font-family: 'Inter', Arial, sans-serif;
+        }
+
+        .navbar {
+            width: 874px;
+            height: 86px;
+            padding: 0 11px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #1f1f1f;
+            border-radius: 50px;
+            box-shadow: 0 20px 35px rgba(0, 0, 0, 0.3);
+        }
+
+        .logo {
+            width: 63px;
+            height: 63px;
+            background-color: #ffffff;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .menu {
+            display: flex;
+            gap: 46px;
+            list-style: none;
+        }
+
+        .menu a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 22px;
+            letter-spacing: -0.2px;
+        }
+
+        .email {
+            width: 234px;
+            height: 63px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #ffffff;
+            color: #111111;
+            text-decoration: none;
+            font-size: 22px;
+            letter-spacing: -0.2px;
+            border-radius: 40px;
+        }
+
+        @media (max-width: 900px) {
+            .navbar {
+                width: 95%;
+                height: auto;
+                padding: 11px;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 16px;
+            }
+
+            .menu {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="logo" aria-label="Home">
+            <svg width="36" height="36" viewBox="0 0 36 36">
+                <circle cx="18" cy="18" r="10.5" fill="#111111"/>
+                <g transform="rotate(25 18 18)" fill="none">
+                    <path d="M2 18 A16 5 0 0 0 34 18" stroke="#ffffff" stroke-width="5"/>
+                    <path d="M8 14.5 C3 15.5 2 17 2 18 A16 5 0 0 0 34 18 C34 17 33 15.5 28 14.5" stroke="#111111" stroke-width="2.4" stroke-linecap="round"/>
+                </g>
+            </svg>
+        </a>
+
+        <ul class="menu">
+            <li><a href="#">Work</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Playground</a></li>
+            <li><a href="#">Resource</a></li>
+        </ul>
+
+        <a href="mailto:ihyaet@gmail.com" class="email">ihyaet@gmail.com</a>
+    </nav>
+
+</body>
+</html>
